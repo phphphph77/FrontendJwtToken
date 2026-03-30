@@ -1,0 +1,13 @@
+.adm-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+  }
+  
+  .adm-container h1 {
+    margin-bottom: 1.5rem;
+    color: #ce64ff;
+  }
